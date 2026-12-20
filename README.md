@@ -2,7 +2,7 @@
 
 ### A specialist agent beneath the Master, holding delegated authority to decide in his place
 
-<img src="assets/avatar-dinh.jpg" alt="The Dinh: a hooded figure in a high-collared coat holding a brass sextant and a closed ledger, a six-spoke compass rose behind him" width="230" align="right" />
+<img src="assets/avatar-dinh.png" alt="The Dinh: ka-tet seat portrait in the set's flat illustrated style" width="230" align="right" />
 
 A member repository of the **[ka-tet](https://github.com/indicaindependent/ka-tet)**.
 
