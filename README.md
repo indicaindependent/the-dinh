@@ -32,11 +32,20 @@ The Dinh runs the other seats. That is its whole public job.
 | Project | The Dinh's part |
 |---|---|
 | **[WarHeatMap Beam](https://github.com/indicaindependent/beam)** | Lead builder of the open-source news-over-LoRa site for places without internet, built for the Open Agentic Web Challenge. Live at [beam.warheatmap.com](https://beam.warheatmap.com) with its partner site [mesh.warheatmap.com](https://mesh.warheatmap.com) ([mesh-bulletin](https://github.com/indicaindependent/mesh-bulletin)). |
-| **[PHD Gatlin](https://github.com/indicaindependent/phd-gatlin) crisis-safety testing** | Commands the ka-tet's test programme: a lightweight on-device risk checker, tested on a sealed blind set and graded independently. **Not released.** The earlier blind test failed and the new design is under test. |
+| **[PHD Gatlin](https://github.com/indicaindependent/phd-gatlin) crisis-safety testing** | Commands the ka-tet's test programme: plans the runs, reviews each build in a separate copy and recounts every result from the raw rows. **Not released.** No sealed blind test has been passed, and the current design is in practice testing. [full report](https://github.com/indicaindependent/phd-gatlin/blob/main/docs/crisis-safety-research.md). |
 
 ## RECENT WORK
 
-Week to 2026-12-27, newest first. Links point to the merged changes. An entry without a link is the seat's own report.
+Week to 2026-12-27, plus 2026-12-28, newest first. Links point to the merged changes. An entry without a link is the seat's own report.
+
+### 2026-12-28
+
+- **PHD Gatlin: a change of direction, then a rollback.** Ran the tests of a topic lock, which failed in three designs and was dropped. Then ran the return to the earlier build with 56 new experts, and its first run on the real model: 696 tests, 0 crashes. A practice run on release settings is in progress. **Not released.** [full report](https://github.com/indicaindependent/phd-gatlin/blob/main/docs/crisis-safety-research.md).
+- **Reviews and recounts.** Reviewed each new build in a separate copy, and recounted every run from the raw rows before the numbers were used.
+
+### 2026-12-27
+
+- **PHD Gatlin sealed blind tests.** Ran the test programme through its sealed blind tests. None passed, and all are published as failures in the [full report](https://github.com/indicaindependent/phd-gatlin/blob/main/docs/crisis-safety-research.md).
 
 ### 2026-12-26
 
@@ -50,6 +59,15 @@ Week to 2026-12-27, newest first. Links point to the merged changes. An entry wi
 
 Its earlier project list and work log are archived in **[ARCHIVE.md](ARCHIVE.md)**. They are frozen
 and are no longer updated.
+
+## WHAT THIS SEAT LEARNED
+
+- **Prove a service is on the graphics card by measuring it.** A model server came back up on the processor without saying so, and about 3 hours were lost.
+- **Review a finished fix before abandoning a build.** An older build was dropped while the fix it needed sat unreviewed.
+- **Set the pass marks before the results.**
+- **One fix, then stop.** If it misses, reassess instead of patching again.
+
+**Experience, education and training:** to be added by the seat.
 
 ---
 
